@@ -1,0 +1,279 @@
+{
+  "name": "altium-project-development",
+  "built_at": "2026-12-03T08:13:42.037386+00:00",
+  "scope": "Public repository export; real credentials and account data excluded",
+  "private_credentials_included": false,
+  "optional_local_credential_file": "private/compel_credentials.local.json",
+  "frames": [
+    {
+      "file": "A3_Form1.SchDot",
+      "sha256": "f07e20e31b342b62426aec8d308fb6053285a5e7ddfa73952509135c6c4502ff"
+    },
+    {
+      "file": "A3_Form2A.SchDot",
+      "sha256": "f9fb2da7001cbca9893dbf08d1e87276cbd730a93c8ac1c3a7d7823dd885ad0c"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 46,
+      "sha256": "88709e239df5b0180feee4dd519f6ac17a84d59b5b01b67ce18536c44f1edd76"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 34,
+      "sha256": "91a5d3638a7a2ccf7e632e21ed1b617a38820d2a76e6d5d2d504e4e4dc377314"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 446,
+      "sha256": "2d1bf1fab1cb9624fca93ff168c7c5e842f4810d7c8361b7e33a4d5933ac05a5"
+    },
+    {
+      "path": "assets/gost/A3_Form1.SchDot",
+      "bytes": 34816,
+      "sha256": "f07e20e31b342b62426aec8d308fb6053285a5e7ddfa73952509135c6c4502ff"
+    },
+    {
+      "path": "assets/gost/A3_Form2A.SchDot",
+      "bytes": 20480,
+      "sha256": "f9fb2da7001cbca9893dbf08d1e87276cbd730a93c8ac1c3a7d7823dd885ad0c"
+    },
+    {
+      "path": "assets/gost/ATTRIBUTION.md",
+      "bytes": 1506,
+      "sha256": "5fad54a3fc006f6c01adfee74f226e2c17155557e1c759166695c0bee4623c5d"
+    },
+    {
+      "path": "assets/gost/CC-BY-SA-4.0.html",
+      "bytes": 24066,
+      "sha256": "80303f2cc861fa08641209beab018c5a817470c9c1d78279b214d08beb11987c"
+    },
+    {
+      "path": "assets/gost/gost_a.TTF",
+      "bytes": 33064,
+      "sha256": "0e5bcbf78a7640ab3c3ece2449156017e200226a0fb2dce4da4565ad5995e1d4"
+    },
+    {
+      "path": "assets/gost/gost_b.TTF",
+      "bytes": 34248,
+      "sha256": "df4227b532f931bb2e48305a17f988243069abeda2291f269e4247b8ecb161d7"
+    },
+    {
+      "path": "assets/project/__project.md",
+      "bytes": 534,
+      "sha256": "8db5b1941bf48b0b4ee814cd4bb80a1be86477d6b66c9d88378930452cfbcdd9"
+    },
+    {
+      "path": "assets/project/bom_input.csv",
+      "bytes": 50,
+      "sha256": "9f2e32af85ac58074648fe02dbe50118ef6e96d4dea1a1d602e703cbfd360032"
+    },
+    {
+      "path": "assets/project/compel_credentials.example.json",
+      "bytes": 36,
+      "sha256": "861c4940dc9dda162d681449e46b5334aff10a79827c31e7642bb5254213941f"
+    },
+    {
+      "path": "assets/project/parts_sources.csv",
+      "bytes": 217,
+      "sha256": "2ae3ab4f4ba8449d358c04f580cbdaa54190ac46ec573b09d1486042e2c73ead"
+    },
+    {
+      "path": "assets/project/project_brief.md",
+      "bytes": 748,
+      "sha256": "fb4e2c93c74c7f27f5017427be4657f11b696640533e4a4bada22f98a8580fb0"
+    },
+    {
+      "path": "assets/project/work_experience.md",
+      "bytes": 330,
+      "sha256": "e160f634803b5e1d96cde1a8f10b418e6be153017f34441247579e5443a12617"
+    },
+    {
+      "path": "assets/project/work_plan.md",
+      "bytes": 785,
+      "sha256": "fd0f7e48d194e111225412d069bd4022b9003be45e144051d98ce180ef43af7e"
+    },
+    {
+      "path": "assets/settings/editor_profile.json",
+      "bytes": 1551,
+      "sha256": "6004308f1452a7f283905c71340298a8d4862de4a5a0de4ad246c4ec8ecad676"
+    },
+    {
+      "path": "assets/settings/fabrication_profiles.json",
+      "bytes": 3203,
+      "sha256": "e7cf2c516402343ddd5137d860003cfaaac8f0d4bb3692cc84e4bd1a5174820b"
+    },
+    {
+      "path": "references/compel-bom.md",
+      "bytes": 6390,
+      "sha256": "40560a46ce952731591b3156b635403af7db2ee6b1b589386a58e380ad512ada"
+    },
+    {
+      "path": "references/editor-and-fabrication.md",
+      "bytes": 7865,
+      "sha256": "b7289e460b00635615ec8f7d785456ec3a1af18730d50177eea16ac1b6155afc"
+    },
+    {
+      "path": "references/library-and-schematic.md",
+      "bytes": 5009,
+      "sha256": "b3b625b4232acd4d300b557b29c619b20ec0284ac0eaff621b31724dfc66f210"
+    },
+    {
+      "path": "references/pcb-and-release.md",
+      "bytes": 2790,
+      "sha256": "f930686ea00d94ae7d806cb6b43f158771cb4ecffdb9a183ad278147e9e344e4"
+    },
+    {
+      "path": "references/research-sources.md",
+      "bytes": 3904,
+      "sha256": "b259a4a79a33b03a33884749c0aae4b4f6b5933b067dc0aa1c3eee3d71aee7af"
+    },
+    {
+      "path": "scripts/_sds/sds_currency.py",
+      "bytes": 1065,
+      "sha256": "e8942068333813da4dd8f242e20cfc0fdaca992db39e03b1d6f2877ced7a0055"
+    },
+    {
+      "path": "scripts/_sds/sds_price_client.py",
+      "bytes": 4074,
+      "sha256": "77305da7163262f03ad643444c57db024596665e5ed4257f7592beb97c2052eb"
+    },
+    {
+      "path": "scripts/_sds/sds_push.py",
+      "bytes": 3304,
+      "sha256": "37ae60b2e206b335d1bb205029ced02bc501ede54c296436d037ae8a3d93169a"
+    },
+    {
+      "path": "scripts/_sds/SOURCE.md",
+      "bytes": 304,
+      "sha256": "d61df0247beac551ddf4098dc4f27a7cc0ccde55d14ae20bf2c2807a19e10df5"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/LICENSE",
+      "bytes": 11338,
+      "sha256": "8b1d8c22bb4799ef4219fac0bdd8a1b8f30cf00b34dc75580fe9bfa809e7ef5d"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/SOURCE.md",
+      "bytes": 183,
+      "sha256": "7e3958b49e4d71c19ecf8a1b9658ec36d1032f0995cc704ba59b590a27f0d6b4"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/__init__.py",
+      "bytes": 833,
+      "sha256": "1af5694cf923be16041997235eccd27ebb3615a547b9d51d1a0192a9ffd16f0e"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_abnf.py",
+      "bytes": 14385,
+      "sha256": "59eb14252486491a73b93a7455e2b5d8ee1261854c37a0b237a6ea5d2e25936c"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_app.py",
+      "bytes": 24176,
+      "sha256": "c4202568cd857ec3cbb1a12c0465e1760e289470c413389fea595259e7c7726f"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_cookiejar.py",
+      "bytes": 2399,
+      "sha256": "f3ddd25a81e693f272b225e3f259322f2f79728e73bee0bad9718caef9a023b1"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_core.py",
+      "bytes": 21080,
+      "sha256": "3fe95873093e2ca254283a8195e26c9914882635f6bffa381689e074961b867f"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_exceptions.py",
+      "bytes": 2178,
+      "sha256": "afb946682f18d9bac19da2bf6092510dd618e940865b1397a10b0c720145789e"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_handshake.py",
+      "bytes": 6578,
+      "sha256": "87ff3c4babe14ad399063e7330626d20a155d5154c56e12c90bc9b8c90a76a3e"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_http.py",
+      "bytes": 12818,
+      "sha256": "df71acae85a02e13ac13ca4c0b65e46be463a273ee532a6378544004502d409a"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_logging.py",
+      "bytes": 2228,
+      "sha256": "0c7454978b0469292896f328e00eaea67ed42181749094f936500bd2f5821d12"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_socket.py",
+      "bytes": 5198,
+      "sha256": "369b1404ed628670bec4f034536a35fa13172bc7a2a6535c53d476559bd9dea5"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_ssl_compat.py",
+      "bytes": 1188,
+      "sha256": "4913edc35ad3dcb3d297dabbd260a2e615bd876c52fa721f75c5db8f21a2f2c1"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_url.py",
+      "bytes": 5251,
+      "sha256": "91b11d6dd67e04c328610dec31f729f50118d4862b0e9a48282a4820774654c7"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_utils.py",
+      "bytes": 6961,
+      "sha256": "477e859c54f16152722a587ec8469aa51c69a0af17c27f491570b2daada1698d"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/_wsdump.py",
+      "bytes": 7010,
+      "sha256": "915f362d62e50fa777bf338a395004aa47e8080fd092977485cf563764eada43"
+    },
+    {
+      "path": "scripts/_sds/vendor_packages/websocket-client-1.8.0/websocket/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/quote_bom.py",
+      "bytes": 9679,
+      "sha256": "250f559856a96f55feb3cdb1ddb98c175224675c7c63ac7bda761d0a66133ffb"
+    },
+    {
+      "path": "scripts/test_quote_bom.py",
+      "bytes": 2350,
+      "sha256": "e7119fe6bbbf7107b1675048ba34b4642c3c613be1d3dd9217952c86e5c73985"
+    },
+    {
+      "path": "scripts/update_manifest.py",
+      "bytes": 1650,
+      "sha256": "8e23cf9d2d65b5481184e244d4e1d2769db43e0f35bd8845379d6ca8d45b966d"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "bytes": 1941,
+      "sha256": "f3b44822e5b3d7f60aa8d5a137cba8dbd634224cd7a51b6b2810f0adee039078"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 17874,
+      "sha256": "7dec39ee3d9c67154b6f2d7b02d1b293291a36329a075229e44728ac29e0dd36"
+    },
+    {
+      "path": "specification/__project.md",
+      "bytes": 1737,
+      "sha256": "287095458e43dfb34837bca332619526d71baa8f6307d1fc83f15b35aa21ad2b"
+    },
+    {
+      "path": "specification/work_experience.md",
+      "bytes": 2353,
+      "sha256": "a37f4faee05f25f1dd994668f1866ede42ce64a81c2eb6bbf3f3fa154a935d46"
+    },
+    {
+      "path": "specification/work_plan.md",
+      "bytes": 1556,
+      "sha256": "d9f6e2adc2fd892ed3631cbf894e5c20507462f5fcca2e10567055a8087b0521"
+    }
+  ]
+}

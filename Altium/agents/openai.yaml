@@ -1,0 +1,6 @@
+interface:
+  display_name: "Разработка проектов Altium"
+  short_description: "Altium: схемы ГОСТ, библиотеки STEP, PCB и BOM"
+  default_prompt: "Используй $altium-project-development для создания или продолжения электронного проекта Altium с библиотекой, читаемой схемой и BOM Compel."
+policy:
+  allow_implicit_invocation: true

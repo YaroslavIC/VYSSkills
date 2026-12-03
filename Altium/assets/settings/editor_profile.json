@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "purpose": "Logical input profile; apply with supported Altium API or UI and verify, not by editing raw binary records",
+  "schematic_document": {
+    "coordinate_unit": "mil",
+    "snap_enabled": true,
+    "snap_step_mil": 100,
+    "visible_grid_enabled": true,
+    "visible_step_mil": 100,
+    "electrical_hotspot_snap_enabled": true,
+    "electrical_snap_distance_mil": 40,
+    "graphics_fine_grid_mil": 25,
+    "fine_grid_use": "Only text/non-electrical graphics; keep pin anchors and wire junctions on the approved electrical lattice"
+  },
+  "schematic_editor_preferences": {
+    "visible_grid_style": "dots",
+    "visible_grid_color": "preserve_readable_current_theme",
+    "imperial_grid_presets_mil": [100, 50, 25, 10],
+    "display_crossovers": true,
+    "display_crossovers_ui": "Preferences > Schematic > General > Display Cross-Overs",
+    "convert_cross_junctions": "preserve_existing"
+  },
+  "schlib": {"coordinate_unit": "mil", "pin_anchor_grid_mil": 100, "preferred_pin_length_mil": 200},
+  "pcb": {
+    "coordinate_unit": "mm",
+    "visible_step_mm": 0.5,
+    "placement_snap_mm": 0.25,
+    "routing_snap_mm": 0.05,
+    "fine_snap_mm": 0.01,
+    "component_grid_exception": "Use exact manufacturer package coordinates and connector/mechanical constraints; never round pad geometry to this grid"
+  },
+  "verification": ["Document grid readback with units", "One unconnected crossing shows a bridge", "One T junction remains connected", "Connectivity unchanged by display preference", "A3 PDF readability"]
+}

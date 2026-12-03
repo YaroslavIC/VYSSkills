@@ -1,0 +1,1 @@
+Read-only SDS adapter verified 2026-12-02. Version20.1.204; own login and HTTP+Centrifuge. Currency rounding crosschecked against309tiers in publicJS. The quote CLI does not call account mutations or GUI/cache writers. Account credentials are supplied locally and are not distributed in this repository.
