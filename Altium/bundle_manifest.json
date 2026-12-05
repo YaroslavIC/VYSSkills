@@ -1,6 +1,6 @@
 {
   "name": "altium-project-development",
-  "built_at": "2026-12-05T12:57:02.342627+00:00",
+  "built_at": "2026-12-05T13:40:53.587467+00:00",
   "scope": "Public repository export; real credentials and account data excluded",
   "private_credentials_included": false,
   "optional_local_credential_file": "private/compel_credentials.local.json",
@@ -112,8 +112,8 @@
     },
     {
       "path": "references/compel-bom.md",
-      "bytes": 6390,
-      "sha256": "40560a46ce952731591b3156b635403af7db2ee6b1b589386a58e380ad512ada"
+      "bytes": 9492,
+      "sha256": "c41e5be590f81f5e12391381106982aca728fc5108104f1065add66e625524a5"
     },
     {
       "path": "references/editor-and-fabrication.md",
@@ -262,23 +262,23 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 21187,
-      "sha256": "86fa7285a084cbed3a7b8078e98f2fa94191f8a844c8d43a9d9741bc3f7f9321"
+      "bytes": 21834,
+      "sha256": "9ecc20faeaa0ad21e9be1f94360181332389e4fcea0ceab800013a057b73c98a"
     },
     {
       "path": "specification/__project.md",
-      "bytes": 8866,
-      "sha256": "357d0af3d9f71acb73ff0b86e51981079ea456d03c8be63724516474b4b0968a"
+      "bytes": 9803,
+      "sha256": "551382b0034c24af74d86fa4a2d0b61fccae4a1cafc36081d2ce7507931cc20e"
     },
     {
       "path": "specification/work_experience.md",
-      "bytes": 10208,
-      "sha256": "24315abd62ea6e3737edfa522893ec563d3ba4bd87a424f9c98bc26d8e6438f3"
+      "bytes": 10950,
+      "sha256": "0b377bb95cae364381d1c4186a0d815bd7793b329048204c92430faecdba4c96"
     },
     {
       "path": "specification/work_plan.md",
-      "bytes": 9039,
-      "sha256": "ab486f63568de09126c36a61684e97a8050a2c1b84e1f24eec8c2ad8ad0a562a"
+      "bytes": 9760,
+      "sha256": "94aa82f67a3c1542414d3dae1f892e12518cfac097fa5b0fd7c3714a9ff5f4d4"
     }
   ]
 }
