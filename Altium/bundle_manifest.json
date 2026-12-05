@@ -1,13 +1,13 @@
 {
   "name": "altium-project-development",
-  "built_at": "2026-12-03T08:14:55.532147+00:00",
+  "built_at": "2026-12-05T12:57:02.342627+00:00",
   "scope": "Public repository export; real credentials and account data excluded",
   "private_credentials_included": false,
   "optional_local_credential_file": "private/compel_credentials.local.json",
   "frames": [
     {
       "file": "A3_Form1.SchDot",
-      "sha256": "f07e20e31b342b62426aec8d308fb6053285a5e7ddfa73952509135c6c4502ff"
+      "sha256": "a31d7b60f4f6509c70578f0692f4f527cca303c13b545bf20c36400dce891ad3"
     },
     {
       "file": "A3_Form2A.SchDot",
@@ -32,8 +32,8 @@
     },
     {
       "path": "assets/gost/A3_Form1.SchDot",
-      "bytes": 34816,
-      "sha256": "f07e20e31b342b62426aec8d308fb6053285a5e7ddfa73952509135c6c4502ff"
+      "bytes": 100352,
+      "sha256": "a31d7b60f4f6509c70578f0692f4f527cca303c13b545bf20c36400dce891ad3"
     },
     {
       "path": "assets/gost/A3_Form2A.SchDot",
@@ -59,6 +59,11 @@
       "path": "assets/gost/gost_b.TTF",
       "bytes": 34248,
       "sha256": "df4227b532f931bb2e48305a17f988243069abeda2291f269e4247b8ecb161d7"
+    },
+    {
+      "path": "assets/gost/logo_symbol_only.png",
+      "bytes": 37895,
+      "sha256": "509d54126a6b45607ff5e85177ec60d414450983cf7a5f6905f23efbcd60faba"
     },
     {
       "path": "assets/project/__project.md",
@@ -117,8 +122,8 @@
     },
     {
       "path": "references/library-and-schematic.md",
-      "bytes": 5009,
-      "sha256": "b3b625b4232acd4d300b557b29c619b20ec0284ac0eaff621b31724dfc66f210"
+      "bytes": 26562,
+      "sha256": "2b7150d3902c7e1afe26faef26633b9ddef5f5fd27414391b3292edb0085498c"
     },
     {
       "path": "references/pcb-and-release.md",
@@ -257,23 +262,23 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 17874,
-      "sha256": "7dec39ee3d9c67154b6f2d7b02d1b293291a36329a075229e44728ac29e0dd36"
+      "bytes": 21187,
+      "sha256": "86fa7285a084cbed3a7b8078e98f2fa94191f8a844c8d43a9d9741bc3f7f9321"
     },
     {
       "path": "specification/__project.md",
-      "bytes": 2103,
-      "sha256": "f1f59061009321c7bb48d100bcca76eca7c8190d36f3ecae5481e7bb0216f0ff"
+      "bytes": 8866,
+      "sha256": "357d0af3d9f71acb73ff0b86e51981079ea456d03c8be63724516474b4b0968a"
     },
     {
       "path": "specification/work_experience.md",
-      "bytes": 2919,
-      "sha256": "05d67d0e9f6050e79760af22dc99f07895e78565b542b0140c5175072b44ee95"
+      "bytes": 10208,
+      "sha256": "24315abd62ea6e3737edfa522893ec563d3ba4bd87a424f9c98bc26d8e6438f3"
     },
     {
       "path": "specification/work_plan.md",
-      "bytes": 2317,
-      "sha256": "9cdddfa63c3da6d9712651f8db95fb79136ff1dbe6cd6678fdba8240741c00f0"
+      "bytes": 9039,
+      "sha256": "ab486f63568de09126c36a61684e97a8050a2c1b84e1f24eec8c2ad8ad0a562a"
     }
   ]
 }
