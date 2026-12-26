@@ -3,7 +3,15 @@
   "checked_on": "2026-12-03",
   "profile_type": "Engineering-selected starting constraints, not native .RUL files and not blanket manufacturing approval",
   "units": "mm",
-  "common_assumptions": {"board_type": "rigid FR4", "copper_um": 35, "layers": 2, "thickness_mm": 1.6, "outline": "routed", "hdi": false, "via_in_pad": false},
+  "common_assumptions": {"board_type": "rigid FR4", "copper_um": 35, "layers": 2, "thickness_mm": 1.6, "outline": "routed", "hdi": false, "via_in_pad": true},
+  "via_in_pad_policy": {
+    "required": false,
+    "via_type": "plated_through",
+    "fill_by_default": false,
+    "copper_cap_by_default": false,
+    "solder_mask": "review_each_side",
+    "solder_paste": "review_apertures_and_wicking"
+  },
   "profiles": {
     "china_jlcpcb_prototype_35um": {
       "manufacturer": "JLCPCB",
